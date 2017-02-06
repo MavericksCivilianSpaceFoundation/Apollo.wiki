@@ -1,5 +1,3 @@
-Welcome to the Apollo wiki!
-
 ![Apollo Reference Design Launch](https://www.rocketmavericks.com/wp-content/uploads/referencedesigns/8535334240_cb8219f9b2_z.jpg)
 
 #License
